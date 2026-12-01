@@ -1,0 +1,147 @@
+TabelaReferenciaCodigo,CodigoTipoVeiculo,CodigoMarca,CodigoModelo,AnoModeloParam,CodigoTipoCombustivelParam,Valor,Marca,Modelo,AnoModelo,CodigoFipe,Combustivel,TipoVeiculo,SiglaCombustivel,MesReferencia,Autenticacao,DataConsulta,ValorNum
+340,1,,,32000,5,"R$ 74.820,00",Fiat,MOBI LIKE 1.0 Fire Flex 5p.,32000,001461-3,Flex,1,F,dezembro de 2026 ,7mk7xtgjlkcz,"terça-feira, 1 de dezembro de 2026 05:27",74820.0
+340,1,,,32000,5,"R$ 95.328,00",Fiat,ARGO DRIVE 1.0 6V Flex,32000,001494-0,Flex,1,F,dezembro de 2026 ,chc080v06xzcz,"terça-feira, 1 de dezembro de 2026 05:27",95328.0
+340,1,,,32000,5,"R$ 165.100,00",Fiat,Toro Freedom 1.3 T270 4x2 Flex Aut.,32000,001538-5,Flex,1,F,dezembro de 2026 ,jkw63kgby0cz,"terça-feira, 1 de dezembro de 2026 05:27",165100.0
+340,1,,,32000,5,"R$ 112.530,00",Fiat,CRONOS DRIVE 1.3 8V Flex Aut.,32000,001554-7,Flex,1,F,dezembro de 2026 ,gk8gj828k3cz,"terça-feira, 1 de dezembro de 2026 05:27",112530.0
+340,1,,,32000,3,"R$ 286.572,00",Fiat,Ducato Cargo 2.2 Diesel (E6),32000,001563-6,Diesel,1,D,dezembro de 2026 ,n5bcdknc8wj1gy,"terça-feira, 1 de dezembro de 2026 05:27",286572.0
+340,1,,,32000,5,"R$ 117.984,00",Fiat,Fastback 1.0 200 Turbo Flex Aut,32000,001568-7,Flex,1,F,dezembro de 2026 ,gsnpwc0s9cj1hl,"terça-feira, 1 de dezembro de 2026 05:27",117984.0
+340,1,,,32000,5,"R$ 109.637,00",Fiat,Strada Endurance 1.3 Flex 8V CS Plus,32000,001569-5,Flex,1,F,dezembro de 2026 ,ggv9vdt2brj1hl,"terça-feira, 1 de dezembro de 2026 05:27",109637.0
+340,1,,,32000,5,"R$ 121.077,00",Fiat,Fiorino Endurance 1.3 Flex 8V 2p,32000,001589-0,Flex,1,F,dezembro de 2026 ,gw83x3tb9dj1hl,"terça-feira, 1 de dezembro de 2026 05:27",121077.0
+340,1,,,32000,5,"R$ 120.039,00",Fiat,PULSE 1.0 Turbo 200  Flex Aut.,32000,001592-0,Flex,1,F,dezembro de 2026 ,gv2dccjnrkj1hl,"terça-feira, 1 de dezembro de 2026 05:27",120039.0
+340,1,,,32000,5,"R$ 171.377,00",Toyota,Corolla XEi 2.0 Flex 16V Aut.,32000,002111-3,Flex,1,F,dezembro de 2026 ,js8crlhdnscz,"terça-feira, 1 de dezembro de 2026 05:27",171377.0
+340,1,,,32000,3,"R$ 293.420,00",Toyota,Hilux CD SR 4x4 2.8 TDI Diesel Aut.,32000,002142-3,Diesel,1,D,dezembro de 2026 ,pfb8fbqmtzcb,"terça-feira, 1 de dezembro de 2026 05:27",293420.0
+340,1,,,32000,5,"R$ 190.521,00",Toyota,Corolla Cross XRE 2.0 16V Flex Aut.,32000,002203-9,Flex,1,F,dezembro de 2026 ,kjp6cnqkflcz,"terça-feira, 1 de dezembro de 2026 05:27",190521.0
+340,1,,,32000,3,"R$ 275.827,00",Ford,TRANSIT Furgão 2.0 Medio Turbo Diesel,32000,003487-8,Diesel,1,D,dezembro de 2026 ,nrqtds9vbpj1gy,"terça-feira, 1 de dezembro de 2026 05:27",275827.0
+340,1,,,32000,3,"R$ 257.451,00",Ford,Ranger XL 2.0 4x4 CD Diesel Mec. ,32000,003502-5,Diesel,1,D,dezembro de 2026 ,m15w4kf6n6j1gy,"terça-feira, 1 de dezembro de 2026 05:27",257451.0
+340,1,,,32000,5,"R$ 136.315,00",GM - Chevrolet,SPIN LT 1.8 8V Econo.Flex 5p Mec.,32000,004414-8,Flex,1,F,dezembro de 2026 ,hg4zftvswrcz,"terça-feira, 1 de dezembro de 2026 05:27",136315.0
+340,1,,,32000,5,"R$ 162.618,00",GM - Chevrolet,SPIN PREMIER 1.8 8V Econo.Flex 5p Aut.,32000,004494-6,Flex,1,F,dezembro de 2026 ,jgz0hpy5nncz,"terça-feira, 1 de dezembro de 2026 05:27",162618.0
+340,1,,,32000,5,"R$ 118.155,00",GM - Chevrolet,ONIX SEDAN Plus LT 1.0 12V TB Flex Aut.,32000,004501-2,Flex,1,F,dezembro de 2026 ,gsvxkbsdx8cz,"terça-feira, 1 de dezembro de 2026 05:27",118155.0
+340,1,,,32000,5,"R$ 88.298,00",GM - Chevrolet,ONIX HATCH LT 1.0 12V Flex 5p Mec.,32000,004517-9,Flex,1,F,dezembro de 2026 ,cdql22snd21cz,"terça-feira, 1 de dezembro de 2026 05:27",88298.0
+340,1,,,32000,5,"R$ 178.215,00",GM - Chevrolet,TRACKER Premier 1.2 Turbo 12V Flex Aut.,32000,004525-0,Flex,1,F,dezembro de 2026 ,j18xh15gbbcz,"terça-feira, 1 de dezembro de 2026 05:27",178215.0
+340,1,,,32000,5,"R$ 151.394,00",GM - Chevrolet,MONTANA LTZ 1.2 Turbo Flex 12V 4p Aut.,32000,004541-1,Flex,1,F,dezembro de 2026 ,h1t1sqm560j1hl,"terça-feira, 1 de dezembro de 2026 05:27",151394.0
+340,1,,,32000,3,"R$ 285.798,00",GM - Chevrolet,S10 Pick-Up WT 2.8 TDI 4x4 CD Diesel Aut,32000,004550-0,Diesel,1,D,dezembro de 2026 ,n4d685vkh5j1gy,"terça-feira, 1 de dezembro de 2026 05:27",285798.0
+340,1,,,32000,3,"R$ 362.925,00",VW - VolksWagen,AMAROK Highline CD 3.0 4x4 TB Dies. Aut.,32000,005483-6,Diesel,1,D,dezembro de 2026 ,r1vklkc636cb,"terça-feira, 1 de dezembro de 2026 05:27",362925.0
+340,1,,,32000,5,"R$ 157.658,00",VW - VolksWagen,VIRTUS Highline 200 TSI 1.0 Flex 12V Aut,32000,005484-4,Flex,1,F,dezembro de 2026 ,h85qsqb8jmcz,"terça-feira, 1 de dezembro de 2026 05:27",157658.0
+340,1,,,32000,5,"R$ 152.910,00",VW - VolksWagen,T-Cross Comfor. 200 TSI 1.0 Flex 5p Aut.,32000,005509-3,Flex,1,F,dezembro de 2026 ,h3l4yq7603j1hl,"terça-feira, 1 de dezembro de 2026 05:27",152910.0
+340,1,,,32000,5,"R$ 138.566,00",VW - VolksWagen,T-Cross 200 TSI 1.0  Flex 12V 5p Aut.,32000,005510-7,Flex,1,F,dezembro de 2026 ,hkssry1llfj1hl,"terça-feira, 1 de dezembro de 2026 05:27",138566.0
+340,1,,,32000,5,"R$ 149.020,00",VW - VolksWagen,Nivus Highline 1.0 200 TSI Flex Aut.,32000,005526-3,Flex,1,F,dezembro de 2026 ,hy1rv8vwx6cz,"terça-feira, 1 de dezembro de 2026 05:27",149020.0
+340,1,,,32000,5,"R$ 208.733,00",VW - VolksWagen,TAOS Highline 1.4 250 TSI Flex Aut.,32000,005528-0,Flex,1,F,dezembro de 2026 ,k614vhccjdcz,"terça-feira, 1 de dezembro de 2026 05:27",208733.0
+340,1,,,32000,5,"R$ 132.648,00",VW - VolksWagen,Saveiro Robust 1.6 Total Flex 16V CD,32000,005537-9,Flex,1,F,dezembro de 2026 ,hbvpmk6bsgj1hl,"terça-feira, 1 de dezembro de 2026 05:27",132648.0
+340,1,,,32000,5,"R$ 108.341,00",VW - VolksWagen,Saveiro Robust 1.6 Total Flex 16V ,32000,005538-7,Flex,1,F,dezembro de 2026 ,gfb6kvybylj1hl,"terça-feira, 1 de dezembro de 2026 05:27",108341.0
+340,1,,,32000,5,"R$ 95.691,00",VW - VolksWagen,Polo Track 1.0 Flex 12V 5p,32000,005540-9,Flex,1,F,dezembro de 2026 ,chh864gkjvkcz,"terça-feira, 1 de dezembro de 2026 05:27",95691.0
+340,1,,,32000,5,"R$ 122.096,00",VW - VolksWagen,Tera 1.0 170 TSI Flex 12V 5p Mec.,32000,005554-9,Flex,1,F,dezembro de 2026 ,gyg426nmccj1hl,"terça-feira, 1 de dezembro de 2026 05:27",122096.0
+340,1,,,32000,1,"R$ 366.010,00",BMW,320iA Modern/Sport TB 2.0/A.Flex/GP 4p,32000,009165-0,Gasolina,1,G,dezembro de 2026 ,r5gpmvf142p,"terça-feira, 1 de dezembro de 2026 05:27",366010.0
+340,1,,,32000,1,"R$ 334.280,00",BMW,X1 SDRIVE 20i GP 2.0 TB Aut.,32000,009323-8,Gasolina,1,G,dezembro de 2026 ,qy8dnx37kgj1f9,"terça-feira, 1 de dezembro de 2026 05:27",334280.0
+340,1,,,32000,5,"R$ 84.985,00",Citroën,C3 Live Pack 1.0 Flex 6V 5p Mec.,32000,011223-2,Flex,1,F,dezembro de 2026 ,ccgrxndw32ycz,"terça-feira, 1 de dezembro de 2026 05:27",84985.0
+340,1,,,32000,5,"R$ 94.871,00",Citroën,BASALT Feel 1.0 Flex 6V 5p Mec.,32000,011238-0,Flex,1,F,dezembro de 2026 ,cg6n5q3w9zpcz,"terça-feira, 1 de dezembro de 2026 05:27",94871.0
+340,1,,,32000,5,"R$ 119.066,00",Honda,CITY Sedan LX 1.5 Flex 16V 4p Aut.,32000,014059-7,Flex,1,F,dezembro de 2026 ,gtx001grz3cz,"terça-feira, 1 de dezembro de 2026 05:27",119066.0
+340,1,,,32000,5,"R$ 149.988,00",Honda,WR-V EX 1.5 Flexone 16V 5p Aut.,32000,014094-5,Flex,1,F,dezembro de 2026 ,hz5yky4hq3cz,"terça-feira, 1 de dezembro de 2026 05:27",149988.0
+340,1,,,32000,5,"R$ 173.754,00",Honda,HR-V EXL 1.5 Flex Sensing 16V 5p Aut.,32000,014110-0,Flex,1,F,dezembro de 2026 ,jw1r1t4znfj1hl,"terça-feira, 1 de dezembro de 2026 05:27",173754.0
+340,1,,,32000,5,"R$ 201.748,00",Honda,HR-V Advance 1.5  Flex TB 16V 5p Aut.,32000,014111-9,Flex,1,F,dezembro de 2026 ,kyv8gcrjqvj1hl,"terça-feira, 1 de dezembro de 2026 05:27",201748.0
+340,1,,,32000,5,"R$ 119.050,00",Honda,CITY Hatchback LX 1.5 Flex 16V Aut.,32000,014116-0,Flex,1,F,dezembro de 2026 ,gtxfz41srmj1hl,"terça-feira, 1 de dezembro de 2026 05:27",119050.0
+340,1,,,32000,5,"R$ 140.201,00",Hyundai,Creta Comfort 1.0 TB 12V Flex Aut.,32000,015200-5,Flex,1,F,dezembro de 2026 ,hmp60l8b82cz,"terça-feira, 1 de dezembro de 2026 05:27",140201.0
+340,1,,,32000,5,"R$ 86.211,00",Hyundai,HB20S Comfort Plus 1.0 Flex 12V Mec.,32000,015239-0,Flex,1,F,dezembro de 2026 ,ccx4jn7362ycz,"terça-feira, 1 de dezembro de 2026 05:27",86211.0
+340,1,,,32000,5,"R$ 196.452,00",Jeep,COMPASS LONG. T270 1.3 TB 4x2 Flex Aut.,32000,017071-2,Flex,1,F,dezembro de 2026 ,krnr434kxbcz,"terça-feira, 1 de dezembro de 2026 05:28",196452.0
+340,1,,,32000,5,"R$ 229.603,00",Jeep,Commander Limited T270 1.3 TB Flex Aut.,32000,017081-0,Flex,1,F,dezembro de 2026 ,l0jp7rcrc9cz,"terça-feira, 1 de dezembro de 2026 05:28",229603.0
+340,1,,,32000,5,"R$ 88.877,00",Hyundai,HB20 Comfort Plus 1.0 Flex 12V Mec.,32000,015245-5,Flex,1,F,dezembro de 2026 ,cdydjzxzz66cz,"terça-feira, 1 de dezembro de 2026 05:28",88877.0
+340,1,,,32000,3,"R$ 286.806,00",Mitsubishi,Triton HPE 2.4 CD 4x4 TB Diesel Aut.,32000,022213-5,Diesel,1,D,dezembro de 2026 ,n5lv11rvfkj1gy,"terça-feira, 1 de dezembro de 2026 05:28",286806.0
+340,1,,,32000,3,"R$ 268.363,00",Nissan,Frontier ATTAC.CD 4x4 2.3 Bi-TB Die. Aut,32000,023160-6,Diesel,1,D,dezembro de 2026 ,ngzh9j8yh3cb,"terça-feira, 1 de dezembro de 2026 05:28",268363.0
+340,1,,,32000,5,"R$ 147.375,00",Nissan,VERSA Exclusive 1.6 16V Flex Aut.,32000,023174-6,Flex,1,F,dezembro de 2026 ,hw3zccf9kgcz,"terça-feira, 1 de dezembro de 2026 05:28",147375.0
+340,1,,,32000,1,"R$ 169.470,00",Nissan,Sentra Advance 2.0 16V Aut.,32000,023187-8,Gasolina,1,G,dezembro de 2026 ,jq0104r71fj1f9,"terça-feira, 1 de dezembro de 2026 05:28",169470.0
+340,1,,,32000,5,"R$ 182.408,00",Nissan,KICKS Exclusive 1.0 Turbo Flex Aut.,32000,023196-7,Flex,1,F,dezembro de 2026 ,j659z4rk1kj1hl,"terça-feira, 1 de dezembro de 2026 05:28",182408.0
+340,1,,,32000,5,"R$ 94.521,00",Peugeot,208 Style 1.0 Flex 6V 5p Mec.,32000,024265-9,Flex,1,F,dezembro de 2026 ,cg2ky3dxw21cz,"terça-feira, 1 de dezembro de 2026 05:28",94521.0
+340,1,,,32000,5,"R$ 136.806,00",Peugeot,2008 Active 1.0 Turbo Flex 5p Aut.,32000,024274-8,Flex,1,F,dezembro de 2026 ,hhqtn46qzqj1hl,"terça-feira, 1 de dezembro de 2026 05:28",136806.0
+340,1,,,32000,3,"R$ 269.887,00",Renault,Master 2.3 dCi Furgão 16V Diesel,32000,025196-8,Diesel,1,D,dezembro de 2026 ,njrxgz47xncb,"terça-feira, 1 de dezembro de 2026 05:28",269887.0
+340,1,,,32000,5,"R$ 67.516,00",Renault,KWID Zen 1.0 Flex 12V 5p Mec.,32000,025266-2,Flex,1,F,dezembro de 2026 ,4vygn2jr84cz,"terça-feira, 1 de dezembro de 2026 05:28",67516.0
+340,1,,,32000,5,"R$ 122.350,00",Renault,OROCH Intense 1.6 Flex 16V Mec.,32000,025312-0,Flex,1,F,dezembro de 2026 ,gysc89yth5cz,"terça-feira, 1 de dezembro de 2026 05:28",122350.0
+340,1,,,32000,5,"R$ 118.251,00",Renault,DUSTER Intense Plus 1.6 16V Flex Mec.,32000,025325-1,Flex,1,F,dezembro de 2026 ,gszdqjx5yqj1hl,"terça-feira, 1 de dezembro de 2026 05:28",118251.0
+340,1,,,32000,5,"R$ 110.563,00",Renault,Kardian Authentic 1.0 TB 12V 5p Aut.,32000,025335-9,Flex,1,F,dezembro de 2026 ,ghyy6139jkj1hl,"terça-feira, 1 de dezembro de 2026 05:28",110563.0
+340,1,,,32000,3,"R$ 212.021,00",RAM,RAMPAGE BIG HORN 2.2 TB CD 4X4 Die Aut.,32000,083026-7,Diesel,1,D,dezembro de 2026 ,lbxnmfnjvfj1gy,"terça-feira, 1 de dezembro de 2026 05:28",212021.0
+340,1,,,32000,4,"R$ 138.777,00",GEELY,EX2 MAX ,32000,088006-0,Elétrico,1,E,dezembro de 2026 ,hk1gh2g1czj1g8,"terça-feira, 1 de dezembro de 2026 05:28",138777.0
+340,1,,,32000,1,"R$ 172.134,00",Caoa Chery,Tiggo 7 Pro Max Drive 1.6 Turbo 16V Aut.,32000,093011-3,Gasolina,1,G,dezembro de 2026 ,jt4wp40569j1f9,"terça-feira, 1 de dezembro de 2026 05:28",172134.0
+340,1,,,32000,5,"R$ 124.020,00",Caoa Chery,Tiggo 5X SPORT 1.5 Turbo Flex Aut.,32000,093014-8,Flex,1,F,dezembro de 2026 ,g0q2zfqr85j1hl,"terça-feira, 1 de dezembro de 2026 05:28",124020.0
+340,1,,,32000,1,"R$ 198.327,00",Caoa Chery,Tiggo 8 PRO 1.6 TGDi Aut.,32000,093018-0,Gasolina,1,G,dezembro de 2026 ,ktvxtshx5yj1f9,"terça-feira, 1 de dezembro de 2026 05:28",198327.0
+340,1,,,32000,6,"R$ 249.405,00",BYD,Song Plus 1.5 16V Aut. (Hibrido),32000,095005-0,Híbrido,1,H,dezembro de 2026 ,mrrf8bs090j1hx,"terça-feira, 1 de dezembro de 2026 05:28",249405.0
+340,1,,,32000,4,"R$ 147.634,00",BYD,Dolphin EV GS (Elétrico),32000,095007-6,Elétrico,1,E,dezembro de 2026 ,hxfc51z63wj1g8,"terça-feira, 1 de dezembro de 2026 05:28",147634.0
+340,1,,,32000,4,"R$ 299.430,00",BYD,Seal (Elétrico),32000,095008-4,Elétrico,1,E,dezembro de 2026 ,pndp66mk6dj1g8,"terça-feira, 1 de dezembro de 2026 05:28",299430.0
+340,1,,,32000,4,"R$ 120.722,00",BYD,Dolphin Mini GS (Elétrico),32000,095010-6,Elétrico,1,E,dezembro de 2026 ,gwv6x5d07gj1g8,"terça-feira, 1 de dezembro de 2026 05:28",120722.0
+340,1,,,32000,6,"R$ 159.010,00",BYD,King GL 1.5 16V Aut. (Hibrido),32000,095012-2,Híbrido,1,H,dezembro de 2026 ,jbrv48y7ylj1hx,"terça-feira, 1 de dezembro de 2026 05:28",159010.0
+340,1,,,32000,4,"R$ 177.413,00",BYD,Yuan Pro (Elétrico),32000,095015-7,Elétrico,1,E,dezembro de 2026 ,j1brvmrpsyj1g8,"terça-feira, 1 de dezembro de 2026 05:28",177413.0
+340,1,,,32000,6,"R$ 330.010,00",BYD,SHARK GS 1.5 16V 4x4 Aut. (Híbrido),32000,095016-5,Híbrido,1,H,dezembro de 2026 ,qs76d74gwvj1hx,"terça-feira, 1 de dezembro de 2026 05:28",330010.0
+340,1,,,32000,6,"R$ 250.027,00",GWM,Haval H6 19 1.5 (Hibrido),32000,096008-0,Híbrido,1,H,dezembro de 2026 ,msg13f34qjj1hx,"terça-feira, 1 de dezembro de 2026 05:28",250027.0
+340,1,,,32000,3,"R$ 336.457,00",GWM,Haval H9 Exclusive TD480,32000,096012-8,Diesel,1,D,dezembro de 2026 ,q1tjl9rhbqj1gy,"terça-feira, 1 de dezembro de 2026 05:28",336457.0
+340,1,,,32000,6,"R$ 165.171,00",Omoda,5 Luxury 1.5 TB FWD,32000,302002-9,Híbrido,1,H,dezembro de 2026 ,jkzs3h7js8j1hx,"terça-feira, 1 de dezembro de 2026 05:28",165171.0
+340,1,,,32000,6,"R$ 251.521,00",Omoda,7 Luxury 1.5 TB FWD,32000,302004-5,Híbrido,1,H,dezembro de 2026 ,mt7cg0v34nj1hx,"terça-feira, 1 de dezembro de 2026 05:28",251521.0
+339,1,,,32000,5,"R$ 77.457,00",Fiat,MOBI LIKE 1.0 Fire Flex 5p.,32000,001461-3,Flex,1,F,novembro de 2026 ,8mhqglwxz7cz,"segunda-feira, 2 de novembro de 2026 08:37",77457.0
+339,1,,,32000,5,"R$ 91.202,00",Fiat,ARGO DRIVE 1.0 6V Flex,32000,001494-0,Flex,1,F,novembro de 2026 ,cftnl134zvvcz,"segunda-feira, 2 de novembro de 2026 08:37",91202.0
+339,1,,,32000,5,"R$ 171.844,00",Fiat,Toro Freedom 1.3 T270 4x2 Flex Aut.,32000,001538-5,Flex,1,F,novembro de 2026 ,jttbyl8jqqcz,"segunda-feira, 2 de novembro de 2026 08:37",171844.0
+339,1,,,32000,5,"R$ 116.390,00",Fiat,CRONOS DRIVE 1.3 8V Flex Aut.,32000,001554-7,Flex,1,F,novembro de 2026 ,gqsrtvxql9cz,"segunda-feira, 2 de novembro de 2026 08:37",116390.0
+339,1,,,32000,3,"R$ 273.257,00",Fiat,Ducato Cargo 2.2 Diesel (E6),32000,001563-6,Diesel,1,D,novembro de 2026 ,nnqdm398nkj1gy,"segunda-feira, 2 de novembro de 2026 08:37",273257.0
+339,1,,,32000,5,"R$ 118.991,00",Fiat,Fastback 1.0 200 Turbo Flex Aut,32000,001568-7,Flex,1,F,novembro de 2026 ,gtt9h80731j1hl,"segunda-feira, 2 de novembro de 2026 08:37",118991.0
+339,1,,,32000,5,"R$ 110.428,00",Fiat,Strada Endurance 1.3 Flex 8V CS Plus,32000,001569-5,Flex,1,F,novembro de 2026 ,ghs13kcl8yj1hl,"segunda-feira, 2 de novembro de 2026 08:37",110428.0
+339,1,,,32000,5,"R$ 123.429,00",Fiat,Fiorino Endurance 1.3 Flex 8V 2p,32000,001589-0,Flex,1,F,novembro de 2026 ,gz1l13h708j1hl,"segunda-feira, 2 de novembro de 2026 08:37",123429.0
+339,1,,,32000,5,"R$ 118.119,00",Fiat,PULSE 1.0 Turbo 200  Flex Aut.,32000,001592-0,Flex,1,F,novembro de 2026 ,gstlztmfmjj1hl,"segunda-feira, 2 de novembro de 2026 08:37",118119.0
+339,1,,,32000,5,"R$ 177.211,00",Toyota,Corolla XEi 2.0 Flex 16V Aut.,32000,002111-3,Flex,1,F,novembro de 2026 ,j03d7v0hgtcz,"segunda-feira, 2 de novembro de 2026 08:37",177211.0
+339,1,,,32000,3,"R$ 303.794,00",Toyota,Hilux CD SR 4x4 2.8 TDI Diesel Aut.,32000,002142-3,Diesel,1,D,novembro de 2026 ,ptjbc7lb47cb,"segunda-feira, 2 de novembro de 2026 08:37",303794.0
+339,1,,,32000,5,"R$ 191.271,00",Toyota,Corolla Cross XRE 2.0 16V Flex Aut.,32000,002203-9,Flex,1,F,novembro de 2026 ,kklgfpyjlmcz,"segunda-feira, 2 de novembro de 2026 08:37",191271.0
+339,1,,,32000,3,"R$ 284.117,00",Ford,TRANSIT Furgão 2.0 Medio Turbo Diesel,32000,003487-8,Diesel,1,D,novembro de 2026 ,n2f36r3l0bj1gy,"segunda-feira, 2 de novembro de 2026 08:37",284117.0
+339,1,,,32000,3,"R$ 257.451,00",Ford,Ranger XL 2.0 4x4 CD Diesel Mec. ,32000,003502-5,Diesel,1,D,novembro de 2026 ,m15w4jcm24j1gy,"segunda-feira, 2 de novembro de 2026 08:37",257451.0
+339,1,,,32000,5,"R$ 138.154,00",GM - Chevrolet,SPIN LT 1.8 8V Econo.Flex 5p Mec.,32000,004414-8,Flex,1,F,novembro de 2026 ,hj9tj0sx0vcz,"segunda-feira, 2 de novembro de 2026 08:37",138154.0
+339,1,,,32000,5,"R$ 164.075,00",GM - Chevrolet,SPIN PREMIER 1.8 8V Econo.Flex 5p Aut.,32000,004494-6,Flex,1,F,novembro de 2026 ,jjpy5vkrblcz,"segunda-feira, 2 de novembro de 2026 08:38",164075.0
+339,1,,,32000,5,"R$ 118.582,00",GM - Chevrolet,ONIX SEDAN Plus LT 1.0 12V TB Flex Aut.,32000,004501-2,Flex,1,F,novembro de 2026 ,gtcfn5lqhlcz,"segunda-feira, 2 de novembro de 2026 08:38",118582.0
+339,1,,,32000,5,"R$ 91.502,00",GM - Chevrolet,ONIX HATCH LT 1.0 12V Flex 5p Mec.,32000,004517-9,Flex,1,F,novembro de 2026 ,cfx5nbgf5r5cz,"segunda-feira, 2 de novembro de 2026 08:38",91502.0
+339,1,,,32000,5,"R$ 181.521,00",GM - Chevrolet,TRACKER Premier 1.2 Turbo 12V Flex Aut.,32000,004525-0,Flex,1,F,novembro de 2026 ,j542kqxkzlcz,"segunda-feira, 2 de novembro de 2026 08:38",181521.0
+339,1,,,32000,5,"R$ 152.015,00",GM - Chevrolet,MONTANA LTZ 1.2 Turbo Flex 12V 4p Aut.,32000,004541-1,Flex,1,F,novembro de 2026 ,h2kmhv2bpgj1hl,"segunda-feira, 2 de novembro de 2026 08:38",152015.0
+339,1,,,32000,3,"R$ 288.175,00",GM - Chevrolet,S10 Pick-Up WT 2.8 TDI 4x4 CD Diesel Aut,32000,004550-0,Diesel,1,D,novembro de 2026 ,n66mldv2dyj1gy,"segunda-feira, 2 de novembro de 2026 08:38",288175.0
+339,1,,,32000,3,"R$ 370.171,00",VW - VolksWagen,AMAROK Highline CD 3.0 4x4 TB Dies. Aut.,32000,005483-6,Diesel,1,D,novembro de 2026 ,sbbx1504h0cb,"segunda-feira, 2 de novembro de 2026 08:38",370171.0
+339,1,,,32000,5,"R$ 150.756,00",VW - VolksWagen,VIRTUS Highline 200 TSI 1.0 Flex 12V Aut,32000,005484-4,Flex,1,F,novembro de 2026 ,h02vxq0rt7cz,"segunda-feira, 2 de novembro de 2026 08:38",150756.0
+339,1,,,32000,5,"R$ 161.885,00",VW - VolksWagen,T-Cross Comfor. 200 TSI 1.0 Flex 5p Aut.,32000,005509-3,Flex,1,F,novembro de 2026 ,jf4clckh69j1hl,"segunda-feira, 2 de novembro de 2026 08:38",161885.0
+339,1,,,32000,5,"R$ 142.062,00",VW - VolksWagen,T-Cross 200 TSI 1.0  Flex 12V 5p Aut.,32000,005510-7,Flex,1,F,novembro de 2026 ,hpwvw64s7rj1hl,"segunda-feira, 2 de novembro de 2026 08:38",142062.0
+339,1,,,32000,5,"R$ 152.165,00",VW - VolksWagen,Nivus Highline 1.0 200 TSI Flex Aut.,32000,005526-3,Flex,1,F,novembro de 2026 ,h2q2h9s8nccz,"segunda-feira, 2 de novembro de 2026 08:38",152165.0
+339,1,,,32000,5,"R$ 201.634,00",VW - VolksWagen,TAOS Highline 1.4 250 TSI Flex Aut.,32000,005528-0,Flex,1,F,novembro de 2026 ,kyq30dzgrbcz,"segunda-feira, 2 de novembro de 2026 08:38",201634.0
+339,1,,,32000,5,"R$ 131.319,00",VW - VolksWagen,Saveiro Robust 1.6 Total Flex 16V CD,32000,005537-9,Flex,1,F,novembro de 2026 ,g89c5bd8xgj1hl,"segunda-feira, 2 de novembro de 2026 08:38",131319.0
+339,1,,,32000,5,"R$ 107.001,00",VW - VolksWagen,Saveiro Robust 1.6 Total Flex 16V ,32000,005538-7,Flex,1,F,novembro de 2026 ,gcshqc672xj1hl,"segunda-feira, 2 de novembro de 2026 08:38",107001.0
+339,1,,,32000,5,"R$ 92.089,00",VW - VolksWagen,Polo Track 1.0 Flex 12V 5p,32000,005540-9,Flex,1,F,novembro de 2026 ,cf410cyp7qycz,"segunda-feira, 2 de novembro de 2026 08:38",92089.0
+339,1,,,32000,5,"R$ 120.711,00",VW - VolksWagen,Tera 1.0 170 TSI Flex 12V 5p Mec.,32000,005554-9,Flex,1,F,novembro de 2026 ,gwvtjxc6tgj1hl,"segunda-feira, 2 de novembro de 2026 08:38",120711.0
+339,1,,,32000,1,"R$ 334.471,00",BMW,X1 SDRIVE 20i GP 2.0 TB Aut.,32000,009323-8,Gasolina,1,G,novembro de 2026 ,qzhbwd6ypzj1f9,"segunda-feira, 2 de novembro de 2026 08:38",334471.0
+339,1,,,32000,5,"R$ 86.090,00",Citroën,C3 Live Pack 1.0 Flex 6V 5p Mec.,32000,011223-2,Flex,1,F,novembro de 2026 ,ccwqj886l5jcz,"segunda-feira, 2 de novembro de 2026 08:38",86090.0
+339,1,,,32000,5,"R$ 96.437,00",Citroën,BASALT Feel 1.0 Flex 6V 5p Mec.,32000,011238-0,Flex,1,F,novembro de 2026 ,chs1cqpfcfmcz,"segunda-feira, 2 de novembro de 2026 08:38",96437.0
+339,1,,,32000,5,"R$ 119.066,00",Honda,CITY Sedan LX 1.5 Flex 16V 4p Aut.,32000,014059-7,Flex,1,F,novembro de 2026 ,gtx000c6d1cz,"segunda-feira, 2 de novembro de 2026 08:38",119066.0
+339,1,,,32000,5,"R$ 150.643,00",Honda,WR-V EX 1.5 Flexone 16V 5p Aut.,32000,014094-5,Flex,1,F,novembro de 2026 ,h0yrlp5xw3cz,"segunda-feira, 2 de novembro de 2026 08:38",150643.0
+339,1,,,32000,5,"R$ 174.674,00",Honda,HR-V EXL 1.5 Flex Sensing 16V 5p Aut.,32000,014110-0,Flex,1,F,novembro de 2026 ,jx36nwhb86j1hl,"segunda-feira, 2 de novembro de 2026 08:38",174674.0
+339,1,,,32000,5,"R$ 203.500,00",Honda,HR-V Advance 1.5  Flex TB 16V 5p Aut.,32000,014111-9,Flex,1,F,novembro de 2026 ,k0xyjp0ln1j1hl,"segunda-feira, 2 de novembro de 2026 08:38",203500.0
+339,1,,,32000,5,"R$ 119.050,00",Honda,CITY Hatchback LX 1.5 Flex 16V Aut.,32000,014116-0,Flex,1,F,novembro de 2026 ,gtxfz3y65kj1hl,"segunda-feira, 2 de novembro de 2026 08:38",119050.0
+339,1,,,32000,5,"R$ 143.552,00",Hyundai,Creta Comfort 1.0 TB 12V Flex Aut.,32000,015200-5,Flex,1,F,novembro de 2026 ,hrm0r3ksmkcz,"segunda-feira, 2 de novembro de 2026 08:38",143552.0
+339,1,,,32000,5,"R$ 86.678,00",Hyundai,HB20S Comfort Plus 1.0 Flex 12V Mec.,32000,015239-0,Flex,1,F,novembro de 2026 ,cc3l8mb756mcz,"segunda-feira, 2 de novembro de 2026 08:38",86678.0
+339,1,,,32000,5,"R$ 91.521,00",Hyundai,HB20 Comfort Plus 1.0 Flex 12V Mec.,32000,015245-5,Flex,1,F,novembro de 2026 ,cfydkdr9bg0cz,"segunda-feira, 2 de novembro de 2026 08:38",91521.0
+339,1,,,32000,5,"R$ 192.043,00",Jeep,COMPASS LONG. T270 1.3 TB 4x2 Flex Aut.,32000,017071-2,Flex,1,F,novembro de 2026 ,klhh864kyncz,"segunda-feira, 2 de novembro de 2026 08:38",192043.0
+339,1,,,32000,5,"R$ 236.715,00",Jeep,Commander Limited T270 1.3 TB Flex Aut.,32000,017081-0,Flex,1,F,novembro de 2026 ,l8v6qt4xfycz,"segunda-feira, 2 de novembro de 2026 08:38",236715.0
+339,1,,,32000,3,"R$ 286.763,00",Mitsubishi,Triton HPE 2.4 CD 4x4 TB Diesel Aut.,32000,022213-5,Diesel,1,D,novembro de 2026 ,n5j9l1rbl9j1gy,"segunda-feira, 2 de novembro de 2026 08:38",286763.0
+339,1,,,32000,3,"R$ 267.650,00",Nissan,Frontier ATTAC.CD 4x4 2.3 Bi-TB Die. Aut,32000,023160-6,Diesel,1,D,novembro de 2026 ,nf4lxtyn11cb,"segunda-feira, 2 de novembro de 2026 08:38",267650.0
+339,1,,,32000,5,"R$ 148.716,00",Nissan,VERSA Exclusive 1.6 16V Flex Aut.,32000,023174-6,Flex,1,F,novembro de 2026 ,hypqbptfzjcz,"segunda-feira, 2 de novembro de 2026 08:38",148716.0
+339,1,,,32000,1,"R$ 169.925,00",Nissan,Sentra Advance 2.0 16V Aut.,32000,023187-8,Gasolina,1,G,novembro de 2026 ,jrklp0bqx6j1f9,"segunda-feira, 2 de novembro de 2026 08:38",169925.0
+339,1,,,32000,5,"R$ 182.173,00",Nissan,KICKS Exclusive 1.0 Turbo Flex Aut.,32000,023196-7,Flex,1,F,novembro de 2026 ,j6xr6prlr6j1hl,"segunda-feira, 2 de novembro de 2026 08:38",182173.0
+339,1,,,32000,5,"R$ 97.490,00",Peugeot,208 Style 1.0 Flex 6V 5p Mec.,32000,024265-9,Flex,1,F,novembro de 2026 ,ch6c3gxkkw8cz,"segunda-feira, 2 de novembro de 2026 08:39",97490.0
+339,1,,,32000,5,"R$ 131.589,00",Peugeot,2008 Active 1.0 Turbo Flex 5p Aut.,32000,024274-8,Flex,1,F,novembro de 2026 ,g9l6c8sg40j1hl,"segunda-feira, 2 de novembro de 2026 08:39",131589.0
+339,1,,,32000,3,"R$ 274.055,00",Renault,Master 2.3 dCi Furgão 16V Diesel,32000,025196-8,Diesel,1,D,novembro de 2026 ,npndst6lntcb,"segunda-feira, 2 de novembro de 2026 08:39",274055.0
+339,1,,,32000,5,"R$ 68.993,00",Renault,KWID Zen 1.0 Flex 12V 5p Mec.,32000,025266-2,Flex,1,F,novembro de 2026 ,5d79vf0d9qcz,"segunda-feira, 2 de novembro de 2026 08:39",68993.0
+339,1,,,32000,5,"R$ 128.015,00",Renault,OROCH Intense 1.6 Flex 16V Mec.,32000,025312-0,Flex,1,F,novembro de 2026 ,g5d9ch5pkzcz,"segunda-feira, 2 de novembro de 2026 08:39",128015.0
+339,1,,,32000,5,"R$ 122.014,00",Renault,DUSTER Intense Plus 1.6 16V Flex Mec.,32000,025325-1,Flex,1,F,novembro de 2026 ,gyc5pyyqjvj1hl,"segunda-feira, 2 de novembro de 2026 08:39",122014.0
+339,1,,,32000,5,"R$ 111.178,00",Renault,Kardian Authentic 1.0 TB 12V 5p Aut.,32000,025335-9,Flex,1,F,novembro de 2026 ,gjn95mpbmxj1hl,"segunda-feira, 2 de novembro de 2026 08:39",111178.0
+339,1,,,32000,3,"R$ 218.101,00",RAM,RAMPAGE BIG HORN 2.2 TB CD 4X4 Die Aut.,32000,083026-7,Diesel,1,D,novembro de 2026 ,lk1m9b02bfj1gy,"segunda-feira, 2 de novembro de 2026 08:39",218101.0
+339,1,,,32000,4,"R$ 139.493,00",GEELY,EX2 MAX ,32000,088006-0,Elétrico,1,E,novembro de 2026 ,hlwg8h2qvgj1g8,"segunda-feira, 2 de novembro de 2026 08:39",139493.0
+339,1,,,32000,1,"R$ 174.228,00",Caoa Chery,Tiggo 7 Pro Max Drive 1.6 Turbo 16V Aut.,32000,093011-3,Gasolina,1,G,novembro de 2026 ,jxlz4b4fk0j1f9,"segunda-feira, 2 de novembro de 2026 08:39",174228.0
+339,1,,,32000,5,"R$ 127.406,00",Caoa Chery,Tiggo 5X SPORT 1.5 Turbo Flex Aut.,32000,093014-8,Flex,1,F,novembro de 2026 ,g4p45ggn1qj1hl,"segunda-feira, 2 de novembro de 2026 08:39",127406.0
+339,1,,,32000,1,"R$ 198.846,00",Caoa Chery,Tiggo 8 PRO 1.6 TGDi Aut.,32000,093018-0,Gasolina,1,G,novembro de 2026 ,kvgsl317krj1f9,"segunda-feira, 2 de novembro de 2026 08:39",198846.0
+339,1,,,32000,6,"R$ 249.402,00",BYD,Song Plus 1.5 16V Aut. (Hibrido),32000,095005-0,Híbrido,1,H,novembro de 2026 ,mrrbwh8xkdj1hx,"segunda-feira, 2 de novembro de 2026 08:39",249402.0
+339,1,,,32000,4,"R$ 149.990,00",BYD,Dolphin EV GS (Elétrico),32000,095007-6,Elétrico,1,E,novembro de 2026 ,hz50tryvrtj1g8,"segunda-feira, 2 de novembro de 2026 08:39",149990.0
+339,1,,,32000,4,"R$ 299.224,00",BYD,Seal (Elétrico),32000,095008-4,Elétrico,1,E,novembro de 2026 ,pm463p5yz0j1g8,"segunda-feira, 2 de novembro de 2026 08:39",299224.0
+339,1,,,32000,4,"R$ 120.983,00",BYD,Dolphin Mini GS (Elétrico),32000,095010-6,Elétrico,1,E,novembro de 2026 ,gw5p0qcn63j1g8,"segunda-feira, 2 de novembro de 2026 08:39",120983.0
+339,1,,,32000,6,"R$ 164.804,00",BYD,King GL 1.5 16V Aut. (Hibrido),32000,095012-2,Híbrido,1,H,novembro de 2026 ,jkkglczypzj1hx,"segunda-feira, 2 de novembro de 2026 08:39",164804.0
+339,1,,,32000,4,"R$ 182.990,00",BYD,Yuan Pro (Elétrico),32000,095015-7,Elétrico,1,E,novembro de 2026 ,j7wgr1g9ybj1g8,"segunda-feira, 2 de novembro de 2026 08:39",182990.0
+339,1,,,32000,6,"R$ 340.427,00",BYD,SHARK GS 1.5 16V 4x4 Aut. (Híbrido),32000,095016-5,Híbrido,1,H,novembro de 2026 ,q6gtt3x4f9j1hx,"segunda-feira, 2 de novembro de 2026 08:39",340427.0
+339,1,,,32000,6,"R$ 250.091,00",GWM,Haval H6 19 1.5 (Hibrido),32000,096008-0,Híbrido,1,H,novembro de 2026 ,mskc6w1dmhj1hx,"segunda-feira, 2 de novembro de 2026 08:39",250091.0
+339,1,,,32000,3,"R$ 339.347,00",GWM,Haval H9 Exclusive TD480,32000,096012-8,Diesel,1,D,novembro de 2026 ,q46kybjrt8j1gy,"segunda-feira, 2 de novembro de 2026 08:39",339347.0
+339,1,,,32000,6,"R$ 162.984,00",Omoda,5 Luxury 1.5 TB FWD,32000,302002-9,Híbrido,1,H,novembro de 2026 ,jhd9wtdzrfj1hx,"segunda-feira, 2 de novembro de 2026 08:39",162984.0
+339,1,,,32000,6,"R$ 252.990,00",Omoda,7 Luxury 1.5 TB FWD,32000,302004-5,Híbrido,1,H,novembro de 2026 ,mwyrn96xjsj1hx,"segunda-feira, 2 de novembro de 2026 08:39",252990.0
+339,1,,,32000,1,"R$ 367.549,00",BMW,320iA Modern/Sport TB 2.0/A.Flex/GP 4p,32000,009165-0,Gasolina,1,G,novembro de 2026 ,r68mp6nsdbp,"terça-feira, 1 de dezembro de 2026 05:28",367549.0
